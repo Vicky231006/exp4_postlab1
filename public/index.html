@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Student Form</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+background:#0f172a;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+/* Glass Card */
+.container{
+width:420px;
+padding:35px;
+border-radius:20px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,0.1);
+box-shadow:0 20px 50px rgba(0,0,0,0.6);
+}
+
+/* Heading */
+h2{
+text-align:center;
+margin-bottom:25px;
+font-weight:600;
+letter-spacing:0.5px;
+}
+
+/* Input Group */
+.field{
+margin-bottom:18px;
+text-align:left;
+}
+
+label{
+font-size:13px;
+color:#94a3b8;
+margin-bottom:6px;
+display:block;
+}
+
+/* Inputs */
+input, select{
+width:100%;
+padding:12px 14px;
+border-radius:10px;
+border:1px solid rgba(255,255,255,0.1);
+background:rgba(255,255,255,0.05);
+color:white;
+font-size:14px;
+outline:none;
+transition:0.25s;
+}
+
+/* Focus effect */
+input:focus, select:focus{
+border-color:#6366f1;
+background:rgba(255,255,255,0.08);
+box-shadow:0 0 0 2px rgba(99,102,241,0.3);
+}
+
+/* Button */
+button{
+width:100%;
+margin-top:10px;
+padding:13px;
+border:none;
+border-radius:12px;
+background:linear-gradient(135deg,#6366f1,#22c55e);
+color:white;
+font-size:15px;
+font-weight:500;
+cursor:pointer;
+transition:0.25s;
+}
+
+/* Hover */
+button:hover{
+transform:translateY(-2px);
+box-shadow:0 10px 20px rgba(0,0,0,0.4);
+}
+
+/* Click */
+button:active{
+transform:scale(0.97);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Student Registration</h2>
+
+<form action="/submit" method="POST">
+
+<div class="field">
+<label>Student Name</label>
+<input type="text" name="name" placeholder="Enter your name" required>
+</div>
+
+<div class="field">
+<label>Branch</label>
+<input type="text" name="branch" placeholder="e.g. Computer Engineering" required>
+</div>
+
+<div class="field">
+<label>Year</label>
+<select name="year">
+<option>First Year</option>
+<option>Second Year</option>
+<option>Third Year</option>
+<option>Fourth Year</option>
+</select>
+</div>
+
+<button type="submit">Create Profile</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
